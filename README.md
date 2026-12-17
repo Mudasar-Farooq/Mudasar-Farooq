@@ -18,4 +18,10 @@ Full Stack Software Engineer (MERN) at Blockrithms, building scalable backends a
 ![](https://streak-stats.demolab.com/?user=Mudasar-Farooq&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Mudasar-Farooq&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+## 🐍 Contribution Snake
+<!-- :snake: SNAKE -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mudasar-Farooq/Mudasar-Farooq/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
